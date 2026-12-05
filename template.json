@@ -1,5 +1,5 @@
 {
-  "name": "Twenty v2 CRM Sales Workspace",
+  "name": "Twenty CRM Sales Workspace",
   "description": "Open-source CRM with background workers and S3 storage. Own your data.",
   "category": "Other",
   "tags": [
@@ -553,5 +553,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Twenty v2 CRM Sales Workspace"
 }
